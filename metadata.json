@@ -1,0 +1,6 @@
+{
+  "name": "Music Player",
+  "description": "A modern offline and online music player with local scan, background service, URL downloads, streaming, sleep timer and EQ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
